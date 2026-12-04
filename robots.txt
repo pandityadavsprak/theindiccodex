@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pandityadavsprak.github.io/theindiccodex/sitemap.xml

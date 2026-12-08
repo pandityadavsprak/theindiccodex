@@ -38,57 +38,22 @@
       background: rgba(18, 20, 23, 0.92);
       backdrop-filter: blur(12px);
     }
-    .nav-wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .brand {
-      font-family: 'Cinzel', serif;
-      font-weight: 800;
-      letter-spacing: 2px;
-      font-size: 1.15rem;
-      color: var(--gold);
-      text-decoration: none;
-    }
+    .nav-wrap { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .brand { font-family: 'Cinzel', serif; font-weight: 800; letter-spacing: 2px; font-size: 1.15rem; color: var(--gold); text-decoration: none; }
     .brand span { color: var(--ivory); font-weight: 600; font-size: 0.78rem; letter-spacing: 1px; margin-left: 8px; opacity: 0.85; }
-    .nav-links a {
-      color: var(--ivory);
-      text-decoration: none;
-      font-size: 0.86rem;
-      padding: 7px 12px;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      transition: 0.2s;
-    }
+    .nav-links a { color: var(--ivory); text-decoration: none; font-size: 0.86rem; padding: 7px 12px; border: 1px solid var(--border); border-radius: 999px; transition: 0.2s; }
     .nav-links a:hover { border-color: var(--gold); color: var(--gold); }
     .hero { max-width: 1120px; margin: 0 auto; padding: 44px 20px 24px; text-align: center; }
-    .pill {
-      display: inline-block; padding: 6px 14px; border-radius: 999px;
-      background: var(--gold-soft); border: 1px solid var(--border);
-      color: var(--gold); font-size: 0.76rem; font-weight: 700;
-      letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 14px;
-    }
+    .pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--gold-soft); border: 1px solid var(--border); color: var(--gold); font-size: 0.76rem; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 14px; }
     .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(1.8rem, 4vw, 2.9rem); line-height: 1.18; margin-bottom: 12px; color: var(--ivory); }
     .hero p { max-width: 680px; margin: 0 auto 22px; color: var(--muted); font-size: 0.98rem; }
     .trust-strip { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; font-size: 0.82rem; color: var(--ivory); opacity: 0.9; }
     .trust-strip span { background: var(--surface); border: 1px solid rgba(255,255,255,0.08); padding: 6px 12px; border-radius: 8px; }
     .filters { max-width: 1120px; margin: 18px auto 8px; padding: 0 20px; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
-    .filter-btn {
-      background: var(--surface); color: var(--muted); border: 1px solid rgba(255,255,255,0.1);
-      padding: 8px 16px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: 0.2s;
-    }
+    .filter-btn { background: var(--surface); color: var(--muted); border: 1px solid rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
     .filter-btn.active, .filter-btn:hover { background: var(--gold); color: #121417; border-color: var(--gold); }
     .grid { max-width: 1120px; margin: 22px auto 64px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
-    .card {
-      background: linear-gradient(180deg, var(--surface) 0%, #15181D 100%);
-      border: 1px solid var(--border); border-radius: 16px; padding: 22px;
-      display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, border-color 0.2s;
-    }
+    .card { background: linear-gradient(180deg, var(--surface) 0%, #15181D 100%); border: 1px solid var(--border); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, border-color 0.2s; }
     .card:hover { transform: translateY(-4px); border-color: var(--gold); }
     .card.featured { border: 1.5px solid var(--gold); box-shadow: 0 12px 32px rgba(212,168,67,0.12); }
     .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
@@ -111,12 +76,83 @@
     .btn-secondary { background: var(--surface-2); color: var(--ivory); border: 1px solid rgba(255,255,255,0.14); }
     .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
     .btn-disabled { background: #2a2e36; color: var(--muted); cursor: not-allowed; }
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.78); display: none; align-items: center; justify-content: center; z-index: 100; padding: 18px; }
-    .modal-backdrop.open { display: flex; }
-    .modal { background: var(--surface); border: 1px solid var(--gold); border-radius: 16px; max-width: 540px; width: 100%; padding: 24px; position: relative; }
-    .modal h3 { font-family: 'Cinzel', serif; color: var(--gold); margin-bottom: 10px; }
-    .modal p { font-size: 0.9rem; color: #e2e6ee; margin-bottom: 10px; }
-    .modal-close { position: absolute; top: 14px; right: 16px; background: none; border: none; color: var(--muted); font-size: 1.4rem; cursor: pointer; }
+
+    /* Modern Top-Layer <dialog> with @starting-style & Scroll Lock */
+    dialog.vault-dialog {
+      margin: auto;
+      padding: 0;
+      max-width: min(540px, calc(100vw - 32px));
+      width: 100%;
+      background: var(--surface);
+      color: var(--ivory);
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      opacity: 0;
+      transition-property: opacity, transform, display, overlay;
+      transition-duration: 0.28s;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      transition-behavior: allow-discrete;
+    }
+    dialog.vault-dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog.vault-dialog[open] {
+      opacity: 1;
+    }
+    @starting-style {
+      dialog.vault-dialog[open] {
+        opacity: 0;
+      }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      dialog.vault-dialog {
+        transform: translateY(10px) scale(0.94);
+      }
+      dialog.vault-dialog[open] {
+        transform: translateY(0) scale(1);
+      }
+      @starting-style {
+        dialog.vault-dialog[open] {
+          transform: translateY(10px) scale(0.94);
+        }
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      dialog.vault-dialog, dialog.vault-dialog::backdrop {
+        transition-duration: 0.1s;
+      }
+    }
+    dialog.vault-dialog::backdrop {
+      background-color: rgba(0, 0, 0, 0);
+      backdrop-filter: blur(0px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+      transition-property: background-color, backdrop-filter, display, overlay;
+      transition-duration: 0.28s;
+      transition-timing-function: ease-out;
+      transition-behavior: allow-discrete;
+    }
+    dialog.vault-dialog[open]::backdrop {
+      background-color: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(4px);
+    }
+    @starting-style {
+      dialog.vault-dialog[open]::backdrop {
+        background-color: rgba(0, 0, 0, 0);
+        backdrop-filter: blur(0px);
+      }
+    }
+    .dialog-inner { padding: 24px; position: relative; }
+    .dialog-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+    .dialog-header h3 { font-family: 'Cinzel', serif; color: var(--gold); font-size: 1.15rem; }
+    .dialog-close {
+      background: var(--surface-2); border: 1px solid rgba(255,255,255,0.14); color: var(--ivory);
+      width: 32px; height: 32px; border-radius: 8px; font-size: 1.1rem; line-height: 1;
+      cursor: pointer; flex-shrink: 0; transition: 0.2s;
+    }
+    .dialog-close:hover { border-color: var(--gold); color: var(--gold); }
+    .dialog-body p { font-size: 0.9rem; color: #e2e6ee; margin-bottom: 10px; }
     footer { border-top: 1px solid rgba(255,255,255,0.08); text-align: center; padding: 26px 20px; color: var(--muted); font-size: 0.82rem; }
   </style>
 </head>
@@ -153,13 +189,15 @@
     <p style="grid-column:1/-1;text-align:center;color:var(--muted);">Loading TheIndicCodex Vault...</p>
   </main>
 
-  <div class="modal-backdrop" id="modal-backdrop">
-    <div class="modal">
-      <button class="modal-close" id="modal-close">&times;</button>
-      <h3 id="modal-title">Sample Preview</h3>
-      <div id="modal-body"></div>
+  <dialog id="vault-modal" class="vault-dialog" closedby="any" aria-labelledby="modal-title">
+    <div class="dialog-inner">
+      <form method="dialog" class="dialog-header">
+        <h3 id="modal-title">Sample Preview</h3>
+        <button type="submit" class="dialog-close" aria-label="Close dialog">&times;</button>
+      </form>
+      <div id="modal-body" class="dialog-body"></div>
     </div>
-  </div>
+  </dialog>
 
   <footer>
     &copy; 2026 TheIndicCodex Media (@TheIndicCodex) · Automated Dynamic Storefront
@@ -168,6 +206,18 @@
   <script>
     let STORE_DATA = null;
     let ACTIVE_CAT = "all";
+    const modal = document.getElementById("vault-modal");
+
+    // Safari fallback for declarative closedby="any" light-dismiss
+    if (!("closedBy" in HTMLDialogElement.prototype)) {
+      modal.addEventListener("click", (event) => {
+        if (event.target !== modal) return;
+        const rect = modal.getBoundingClientRect();
+        const inside = rect.top <= event.clientY && event.clientY <= rect.bottom &&
+                       rect.left <= event.clientX && event.clientX <= rect.right;
+        if (!inside) modal.close();
+      });
+    }
 
     async function loadStore() {
       const res = await fetch("./books.json?v=" + Date.now());
@@ -179,7 +229,7 @@
       const grid = document.getElementById("book-grid");
       const books = STORE_DATA.books.filter(b => ACTIVE_CAT === "all" || b.category === ACTIVE_CAT);
       grid.innerHTML = books.map(book => {
-        const isComingSoon = book.status === "coming_soon" && !book.pdf_download_url;
+        const isComingSoon = book.status === "coming_soon";
         const buyBtn = isComingSoon
           ? `<button class="btn btn-disabled" disabled>Coming Soon</button>`
           : `<button class="btn btn-primary" onclick="startCheckout('${book.id}')">Buy Now · ₹${book.price_inr}</button>`;
@@ -214,7 +264,7 @@
     function openModal(title, html) {
       document.getElementById("modal-title").textContent = title;
       document.getElementById("modal-body").innerHTML = html;
-      document.getElementById("modal-backdrop").classList.add("open");
+      if (!modal.open) modal.showModal();
     }
 
     function openPreview(bookId) {
@@ -276,10 +326,6 @@
       if (book.razorpay_fallback_url) window.open(book.razorpay_fallback_url, "_blank", "noopener");
     }
 
-    document.getElementById("modal-close").onclick = () => document.getElementById("modal-backdrop").classList.remove("open");
-    document.getElementById("modal-backdrop").onclick = (e) => {
-      if (e.target.id === "modal-backdrop") document.getElementById("modal-backdrop").classList.remove("open");
-    };
     document.getElementById("filters").addEventListener("click", (e) => {
       if (!e.target.classList.contains("filter-btn")) return;
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));

@@ -1,0 +1,222 @@
+{
+  "store_name": "TheIndicCodex Official eBook Store",
+  "brand_handle": "@TheIndicCodex",
+  "checkout_worker_url": "https://theindiccodex-checkout.sy5742761.workers.dev",
+  "currency_default": "INR",
+  "books": [
+    {
+      "id": "combo-master",
+      "volume": "MASTER BUNDLE",
+      "category": "bundle",
+      "featured": true,
+      "badge": "BEST VALUE · SAVE 50%",
+      "title": "All-6 Master Library Combo",
+      "subtitle": "Complete Collector Vault (Vol. 01 – Vol. 06)",
+      "price_inr": 299,
+      "mrp_inr": 594,
+      "price_usd": 9,
+      "pages": "240+ Pages · 6 Collector PDFs",
+      "razorpay_fallback_url": "https://rzp.io/rzp/4UzPDc8",
+      "pdf_download_url": "https://rzp.io/rzp/4UzPDc8",
+      "highlights": [
+        "All 6 verified forensic history & economic mystery volumes in 1 download",
+        "70% deeper primary-source archives (NAI, ASI, RBI, Gazetteers) not in videos",
+        "Exam-ready timelines, maps & Saral Hindi/English reference tables"
+      ],
+      "sample_preview": [
+        "Includes Vol. 01 (Adrishya Rahasya), Vol. 02 (Praman Jo Bhula Diye Gaye), Vol. 03 (Modern Systems), Vol. 04 (1959 Gulf Rupee), Vol. 05 (Aravalli Shield), and Vol. 06 (Kagazi Raj).",
+        "Every volume separates Tier-1 physical/archival proof from popular myths with full clickable source citations."
+      ]
+    },
+    {
+      "id": "vol-08",
+      "volume": "VOL. 08 · NEW",
+      "category": "defence",
+      "featured": true,
+      "badge": "TRENDING · DEC 2026",
+      "title": "AMCA: India's 5th-Gen Stealth Gamble",
+      "subtitle": "₹15,000 Cr 50-30-20 Deal, S-Duct Physics & The 2,000K Engine Wall",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "48 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "",
+      "status": "coming_soon",
+      "pdf_download_url": "",
+      "highlights": [
+        "Full Dec 2026 Bharat Forge (50%) + BEML (30%) + Data Patterns (20%) L1 breakdown",
+        "Annotated S-shaped serpentine intake & stealth radar-deflection blueprints",
+        "GE F414 vs. 120 kN Safran–GTRE & Rolls-Royce engine dossier + 360° 5th-gen matrix"
+      ],
+      "sample_preview": [
+        "Chapter 1 Blueprint: Why HAL's ₹2+ Lakh Cr order book triggered tender bandwidth limits without implying technical failure.",
+        "Bonus UPSC/Defence Cheat-Sheet: Side-by-side comparison of F-22, F-35A, J-20, Su-57 & AMCA Mk1/Mk2 timelines (2027–2035)."
+      ]
+    },
+    {
+      "id": "vol-07",
+      "volume": "VOL. 07",
+      "category": "economy",
+      "featured": false,
+      "badge": "LATEST RELEASE",
+      "title": "1918 Silver Crisis & US Pittman Act",
+      "subtitle": "When India Almost Ran Out of Silver Rupees",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "44 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "https://rzp.io/rzp/ebhJkQn",
+      "pdf_download_url": "https://drive.google.com/file/d/1OjpWbloToOPbEyGFLpd9-2dHAFJZlGMr/view",
+      "highlights": [
+        "Primary 1918 RBI/Imperial Bank & US Senate Pittman Act archival excerpts",
+        "How 200 million US silver dollars were melted to rescue India's currency",
+        "Economic history cheat-sheet & silver-standard collapse timeline"
+      ],
+      "sample_preview": [
+        "Exposes how World War I trade surpluses drained India's silver reserves to the brink of inconvertibility in April 1918.",
+        "Includes annotated 1918 currency tables and primary-source verification notes."
+      ]
+    },
+    {
+      "id": "vol-06",
+      "volume": "VOL. 06",
+      "category": "economy",
+      "featured": false,
+      "badge": "ECONOMIC HISTORY",
+      "title": "Kagazi Raj",
+      "subtitle": "How Paper Currency Reshaped Colonial & Modern India",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "40 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "https://rzp.io/rzp/FwunmkQY",
+      "pdf_download_url": "https://rzp.io/rzp/FwunmkQY",
+      "highlights": [
+        "Evolution from silver coins to sovereign paper currency in India",
+        "Archival currency acts, mint records & RBI monetary milestones",
+        "Concise revision notes for finance & Indian history readers"
+      ],
+      "sample_preview": [
+        "Traces the hidden monetary shifts behind India's transition from metallic coinage to modern fiat notes.",
+        "Backed by primary archival acts and clear Saral Hindi/English explainers."
+      ]
+    },
+    {
+      "id": "vol-05",
+      "volume": "VOL. 05",
+      "category": "heritage",
+      "featured": false,
+      "badge": "GEO-ECOLOGY",
+      "title": "The Aravalli Shield",
+      "subtitle": "2-Billion-Year-Old Mountain Barrier & The 100-Metre Rule",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "42 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "https://rzp.io/rzp/oxJjG0B",
+      "pdf_download_url": "https://rzp.io/rzp/oxJjG0B",
+      "highlights": [
+        "Supreme Court & Forest Survey records on the 31 vanished Aravalli hills",
+        "How the Aravallis block Thar Desert dust storms from reaching Delhi-NCR",
+        "Geological cross-sections & policy timeline cheat-sheet"
+      ],
+      "sample_preview": [
+        "Breaks down the exact 100-metre elevation definition and why geologists call the Aravallis North India's green wall.",
+        "Includes annotated Supreme Court order excerpts and groundwater recharge maps."
+      ]
+    },
+    {
+      "id": "vol-04",
+      "volume": "VOL. 04",
+      "category": "economy",
+      "featured": false,
+      "badge": "MONETARY MYSTERY",
+      "title": "1959 Secret 'Gulf Rupee'",
+      "subtitle": "When RBI's Red Notes Were Banned Inside India",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "44 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "https://rzp.io/rzp/iO03NEVB",
+      "pdf_download_url": "https://rzp.io/rzp/iO03NEVB",
+      "highlights": [
+        "1959 RBI Amendment Act & gold-smuggling mechanics from Dubai/Kuwait",
+        "Why special Z-prefix red/orange Indian rupees circulated across Gulf states",
+        "Full timeline through the 1966 devaluation & Gulf currency exit"
+      ],
+      "sample_preview": [
+        "Reveals how gold smugglers exploited the Indian Rupee in Persian Gulf ports, forcing RBI to print a separate external rupee in 1959.",
+        "Includes verified RBI gazette citations and currency exchange tables."
+      ]
+    },
+    {
+      "id": "vol-03",
+      "volume": "VOL. 03",
+      "category": "heritage",
+      "featured": false,
+      "badge": "ANCIENT SCIENCE",
+      "title": "Modern Systems, Ancient Roots",
+      "subtitle": "Verifiable Engineering & Metallurgy of Bharat",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "38 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "https://rzp.io/rzp/TD1R0YXP",
+      "pdf_download_url": "https://rzp.io/rzp/TD1R0YXP",
+      "highlights": [
+        "Evidence-first breakdown of Indian hydraulic, metallurgical & structural feats",
+        "Zero myth-inflation: peer-reviewed lab & ASI findings separated from folklore",
+        "Quick-reference engineering comparison tables"
+      ],
+      "sample_preview": [
+        "Examines documented Indian water-harvesting, zinc-smelting, and structural techniques using peer-reviewed archaeological citations."
+      ]
+    },
+    {
+      "id": "vol-02",
+      "volume": "VOL. 02",
+      "category": "heritage",
+      "featured": false,
+      "badge": "ARCHAEOLOGY",
+      "title": "Praman Jo Bhula Diye Gaye",
+      "subtitle": "Forgotten Inscriptions, Excavations & Primary Evidence",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "40 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "https://rzp.io/rzp/mlGLe3H7",
+      "pdf_download_url": "https://rzp.io/rzp/mlGLe3H7",
+      "highlights": [
+        "Primary epigraphic and ASI excavation reports rarely covered in textbooks",
+        "Site-by-site dating methodology & carbon-dating verification notes",
+        "Structured study summary for Indian heritage learners"
+      ],
+      "sample_preview": [
+        "Collects overlooked epigraphic records and field reports with clear distinctions between confirmed evidence and open scholarly debate."
+      ]
+    },
+    {
+      "id": "vol-01",
+      "volume": "VOL. 01",
+      "category": "heritage",
+      "featured": false,
+      "badge": "FOUNDATION EDITION",
+      "title": "Adrishya Rahasya",
+      "subtitle": "TheIndicCodex Forensic History Collector Edition",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "38 Pages · Collector Dossier PDF",
+      "razorpay_fallback_url": "https://rzp.io/rzp/98JVMcC",
+      "pdf_download_url": "https://rzp.io/rzp/98JVMcC",
+      "highlights": [
+        "Foundational forensic-history dossiers from @TheIndicCodex",
+        "Myth-vs-Fact separation backed by verified archival references",
+        "Clean mobile & print-ready collector layout"
+      ],
+      "sample_preview": [
+        "The inaugural Collector Volume establishing TheIndicCodex's Truth-First, Story-Second investigative methodology."
+      ]
+    }
+  ]
+}

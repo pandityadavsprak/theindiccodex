@@ -201,3 +201,21 @@
     }
   ]
 }
+{
+  "id": "vol-09",
+  "volume": "VOL. 09",
+  "title": "वल्लभी विद्यापीठ (475–783 CE): Global Archival Codex",
+  "shortTitle": "Vol 9: Valabhi Codex",
+  "subtitle": "जब रोम और एथेंस ढह रहे थे, गुजरात का समुद्री विश्वविद्यालय विश्व को नीति, व्यापार और कानून पढ़ा रहा था",
+  "priceInr": 99,
+  "pages": 15,
+  "language": "Hindi (Devanagari) + English Archival Maps",
+  "badge": "NEW • ASI 2026 + UPSC",
+  "coverImage": "covers/TheIndicCodex_Vol09_Valabhi_Cover.png",
+  "previewUrl": "https://drive.google.com/file/d/1a5LZcKIvwfc7s9xPbqVcJcjGhQhZqJKO/view?usp=drivesdk",
+  "highlights": [
+    "NIAS–ISRO (JISRS 53(6)) 350×350m Mound M + ASI Phase-2 (₹93.34L PIB) Blueprint",
+    "Global Timeline: Rome 476 CE, Athens 529 CE, Tang China 640 CE & Baghdad 762 CE",
+    "Official 36-State GoI Map, Maitraka Archival Plates, Rule R2 Ledger & UPSC Vault"
+  ]
+}

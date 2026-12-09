@@ -27,6 +27,32 @@
       ]
     },
     {
+      "id": "vol-09",
+      "volume": "VOL. 09 · NEW",
+      "category": "heritage",
+      "featured": true,
+      "badge": "NEW • ASI 2026 + UPSC",
+      "title": "वल्लभी विद्यापीठ (475–783 CE): Global Archival Codex",
+      "shortTitle": "Vol 9: Valabhi Codex",
+      "subtitle": "जब रोम और एथेंस ढह रहे थे, गुजरात का समुद्री विश्वविद्यालय विश्व को नीति, व्यापार और कानून पढ़ा रहा था",
+      "price_inr": 99,
+      "mrp_inr": 199,
+      "price_usd": 4,
+      "pages": "15 Pages · Collector Dossier PDF",
+      "language": "Hindi (Devanagari) + English Archival Maps",
+      "coverImage": "covers/TheIndicCodex_Vol09_Valabhi_Cover.png",
+      "previewUrl": "https://drive.google.com/file/d/1a5LZcKIvwfc7s9xPbqVcJcjGhQhZqJKO/view?usp=drivesdk",
+      "highlights": [
+        "NIAS–ISRO (JISRS 53(6)) 350×350m Mound M + ASI Phase-2 (₹93.34L PIB) Blueprint",
+        "Global Timeline: Rome 476 CE, Athens 529 CE, Tang China 640 CE & Baghdad 762 CE",
+        "Official 36-State GoI Map, Maitraka Archival Plates, Rule R2 Ledger & UPSC Vault"
+      ],
+      "sample_preview": [
+        "Explores Gujarat's maritime university (475–783 CE) with NIAS–ISRO satellite mound blueprints and ASI Phase-2 archival records.",
+        "Includes global comparative timeline, Maitraka copper-plate epigraphy, and UPSC-ready reference vault."
+      ]
+    },
+    {
       "id": "vol-08",
       "volume": "VOL. 08 · NEW",
       "category": "defence",
@@ -148,74 +174,4 @@
       "mrp_inr": 199,
       "price_usd": 4,
       "pages": "38 Pages · Collector Dossier PDF",
-      "highlights": [
-        "Evidence-first breakdown of Indian hydraulic, metallurgical & structural feats",
-        "Zero myth-inflation: peer-reviewed lab & ASI findings separated from folklore",
-        "Quick-reference engineering comparison tables"
-      ],
-      "sample_preview": [
-        "Examines documented Indian water-harvesting, zinc-smelting, and structural techniques using peer-reviewed archaeological citations."
-      ]
-    },
-    {
-      "id": "vol-02",
-      "volume": "VOL. 02",
-      "category": "heritage",
-      "featured": false,
-      "badge": "ARCHAEOLOGY",
-      "title": "Praman Jo Bhula Diye Gaye",
-      "subtitle": "Forgotten Inscriptions, Excavations & Primary Evidence",
-      "price_inr": 99,
-      "mrp_inr": 199,
-      "price_usd": 4,
-      "pages": "40 Pages · Collector Dossier PDF",
-      "highlights": [
-        "Primary epigraphic and ASI excavation reports rarely covered in textbooks",
-        "Site-by-site dating methodology & carbon-dating verification notes",
-        "Structured study summary for Indian heritage learners"
-      ],
-      "sample_preview": [
-        "Collects overlooked epigraphic records and field reports with clear distinctions between confirmed evidence and open scholarly debate."
-      ]
-    },
-    {
-      "id": "vol-01",
-      "volume": "VOL. 01",
-      "category": "heritage",
-      "featured": false,
-      "badge": "FOUNDATION EDITION",
-      "title": "Adrishya Rahasya",
-      "subtitle": "TheIndicCodex Forensic History Collector Edition",
-      "price_inr": 99,
-      "mrp_inr": 199,
-      "price_usd": 4,
-      "pages": "38 Pages · Collector Dossier PDF",
-      "highlights": [
-        "Foundational forensic-history dossiers from @TheIndicCodex",
-        "Myth-vs-Fact separation backed by verified archival references",
-        "Clean mobile & print-ready collector layout"
-      ],
-      "sample_preview": [
-        "The inaugural Collector Volume establishing TheIndicCodex's Truth-First, Story-Second investigative methodology."
-      ]
-    }
-  ]
-}
-{
-  "id": "vol-09",
-  "volume": "VOL. 09",
-  "title": "वल्लभी विद्यापीठ (475–783 CE): Global Archival Codex",
-  "shortTitle": "Vol 9: Valabhi Codex",
-  "subtitle": "जब रोम और एथेंस ढह रहे थे, गुजरात का समुद्री विश्वविद्यालय विश्व को नीति, व्यापार और कानून पढ़ा रहा था",
-  "priceInr": 99,
-  "pages": 15,
-  "language": "Hindi (Devanagari) + English Archival Maps",
-  "badge": "NEW • ASI 2026 + UPSC",
-  "coverImage": "covers/TheIndicCodex_Vol09_Valabhi_Cover.png",
-  "previewUrl": "https://drive.google.com/file/d/1a5LZcKIvwfc7s9xPbqVcJcjGhQhZqJKO/view?usp=drivesdk",
-  "highlights": [
-    "NIAS–ISRO (JISRS 53(6)) 350×350m Mound M + ASI Phase-2 (₹93.34L PIB) Blueprint",
-    "Global Timeline: Rome 476 CE, Athens 529 CE, Tang China 640 CE & Baghdad 762 CE",
-    "Official 36-State GoI Map, Maitraka Archival Plates, Rule R2 Ledger & UPSC Vault"
-  ]
-}
+      "highlights

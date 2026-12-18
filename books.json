@@ -27,6 +27,30 @@
       ]
     },
     {
+      "id": "vol-10",
+      "volume": "VOL. 10",
+      "category": "heritage",
+      "featured": true,
+      "badge": "NEW 2026 COLLECTOR EDITION",
+      "title": "Vol 10: Durg Vyuha",
+      "subtitle": "The Forgotten Engineering of India's Unconquerable Forts",
+      "price_inr": 199,
+      "mrp_inr": 399,
+      "price_usd": 7,
+      "pages": "9 Pages · Illustrated Collector Dossier PDF + 5p Free Preview",
+      "highlights": [
+        "Kumbhalgarh (36 km Aravalli citadel), Sindhudurg (July 2025 UNESCO sea fort), Golconda (1 km acoustic defense) & Daulatabad (50 m vertical scarp + Andheri trap)",
+        "Custom engineering schematics, 838-year comparative chart & UPSC/State PCS quick-revision tables",
+        "100% ASI, UNESCO & primary-source verified with zero exaggeration"
+      ],
+      "sample_preview": [
+        "Includes a 5-page free preview covering Durg Shastra terrain engineering, the 4-fort elevation & timeline chart, and Kumbhalgarh's 7 fortified pols.",
+        "Every date, inscription, and military mechanism is cross-checked against ASI summaries and UNESCO World Heritage records (including Sindhudurg's 11 July 2025 inscription)."
+      ],
+      "preview_url": "https://drive.google.com/file/d/116m_L-8VGNlExb3u46rpXZJnHdxZOAeG/view",
+      "cover_url": "https://drive.google.com/uc?export=view&id=10LB88X4_1_r_qMp6kBh_Le_SoFzBjzUX"
+    },
+    {
       "id": "vol-09",
       "volume": "VOL. 09 · NEW",
       "title": "वल्लभी विद्यापीठ (475–783 CE): Global Archival Codex",

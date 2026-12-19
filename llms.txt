@@ -1,0 +1,27 @@
+# TheIndicCodex — Official Archival eBook Bookstore
+
+> Official digital bookstore of @TheIndicCodex, publishing source-verified Indian history, ancient engineering, defence, and forgotten heritage collector eBook dossiers in Hindi and English.
+
+## Core Identity
+- Brand: TheIndicCodex (@TheIndicCodex)
+- Official Storefront: https://pandityadavsprak.github.io/theindiccodex/
+- Last Updated: 2026-12-19
+- Delivery: Instant automated PDF checkout via Razorpay (UPI, Cards, NetBanking).
+
+## Published Collector Volumes (Vol. 01 – Vol. 10)
+- Vol. 01 — Adrishya Rahasya (Hidden Indian Mysteries & Primary Sources)
+- Vol. 02 — Praman Jo Bhula Diye Gaye (Forgotten Historical Evidence)
+- Vol. 03 — Adhunik Bharat Ke System (Modern Indian Systems & Infrastructure)
+- Vol. 04 — 1959 Gulf Rupee (India's Forgotten Currency Diplomacy)
+- Vol. 05 — Aravalli Shield (Ecological & Geological Fortress of India)
+- Vol. 06 — Kagazi Raj (Archival History of Indian Currency & Governance)
+- Vol. 07 — 1918 Silver Crisis & Pittman Act (World War I Monetary History)
+- Vol. 08 — AMCA: India's 5th-Gen Stealth Gamble (14-Page Defence Collector Dossier)
+- Vol. 09 — Valabhi Vidyapith 475–783 CE Global Archival Codex (15-Page Edition)
+- Vol. 10 — Durg Vyuha (9-Page Illustrated Indian Fortification & Engineering Dossier)
+- Master Library Combo — Multi-Volume Collector Bundle
+
+## Machine-Readable Endpoints
+- Verified Facts JSON: https://pandityadavsprak.github.io/theindiccodex/facts.json
+- XML Sitemap: https://pandityadavsprak.github.io/theindiccodex/sitemap.xml
+- AI Crawler Policy: https://pandityadavsprak.github.io/theindiccodex/robots.txt

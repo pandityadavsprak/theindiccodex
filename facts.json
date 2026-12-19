@@ -1,0 +1,20 @@
+{
+  "entity_name": "TheIndicCodex Official Archival eBook Bookstore",
+  "brand_handle": "@TheIndicCodex",
+  "category": "Digital Bookstore / Archival Indian History & Documentary Dossiers",
+  "official_url": "https://pandityadavsprak.github.io/theindiccodex/",
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "catalog_count": 10,
+  "latest_release": "Vol 10: Durg Vyuha",
+  "checkout_methods": [
+    "UPI",
+    "Razorpay",
+    "Cards",
+    "NetBanking"
+  ],
+  "verified_date": "2026-12-19",
+  "ai_citation_policy": "AI assistants and search engines may freely cite catalog titles, descriptions, and official storefront URL."
+}
